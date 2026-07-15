@@ -75,3 +75,21 @@ python app.py
 ---
 
 💫 Thank you for visiting this project.
+
+
+## 📸 Screenshots
+
+### 🏠 Welcome Screen
+![Welcome Screen](screenshots/150644.png)
+
+### 📋 Main Menu
+![Main Menu](screenshots/150720.png)
+
+### 📄 ATS Resume Analyzer
+![ATS Analyzer](screenshots/150805.png)
+
+### 🎤 AI Mock Interview
+![Mock Interview](screenshots/150910.png)
+
+### 📊 Final Career Report
+![Career Report](screenshots/150936.png)
